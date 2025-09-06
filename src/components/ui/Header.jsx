@@ -28,16 +28,16 @@ const Header = () => {
       path: '/client-transformation-stories',
       description: 'Success stories and transformations'
     },
-    {
-      name: 'Threat Intelligence',
-      path: '/threat-intelligence',
-      description: 'Real-time security insights'
-    },
-    {
-      name: 'Compliance Hub',
-      path: '/compliance-hub',
-      description: 'Regulatory compliance solutions'
-    }
+    // {
+    //   name: 'Threat Intelligence',
+    //   path: '/threat-intelligence',
+    //   description: 'Real-time security insights'
+    // },
+    // {
+    //   name: 'Compliance Hub',
+    //   path: '/compliance-hub',
+    //   description: 'Regulatory compliance solutions'
+    // }
   ];
 
   const secondaryItems = [
@@ -107,7 +107,7 @@ const Header = () => {
             ))}
             
             {/* More Menu */}
-            <div className="relative group">
+            {/* <div className="relative group">
               <button className="flex items-center px-4 py-2 text-sm font-medium text-foreground hover:text-primary hover:bg-muted/50 rounded-md transition-all duration-300">
                 More
                 <Icon name="ChevronDown" size={16} className="ml-1 group-hover:rotate-180 transition-transform duration-300" />
@@ -126,7 +126,7 @@ const Header = () => {
                   ))}
                 </div>
               </div>
-            </div>
+            </div> */}
           </nav>
 
           {/* CTA Section */}
